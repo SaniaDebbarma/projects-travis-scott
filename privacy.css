@@ -1,0 +1,215 @@
+.urbo-studio-terms-conditions,
+.urbo-studio-terms-conditions * {
+  box-sizing: border-box;
+}
+.urbo-studio-terms-conditions {
+  background: #ffffff;
+  height: 1767px;
+  position: relative;
+}
+.header {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-1 {
+  background: #0b1d26;
+  width: 1440px;
+  height: 158px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+}
+.rectangle-3 {
+  background: linear-gradient(
+    180deg,
+    rgba(11, 29, 38, 1) 0%,
+    rgba(30, 30, 30, 1) 100%
+  );
+  border-radius: 16px;
+  border-width: 2px;
+  border-style: solid;
+  border-image: linear-gradient(
+    180deg,
+    rgba(11, 29, 38, 1) 0%,
+    rgba(41, 107, 140, 1) 100%
+  );
+  border-image-slice: 1;
+  width: 127px;
+  height: 45px;
+  position: absolute;
+  left: 1128px;
+  top: 68px;
+}
+.sign-in-button {
+  display: inline-block;
+  width: 127px;
+  height: 45px;
+  padding: 0;
+  background-color: transparent;
+  border: none;
+  color: white; /* Darker Text for Visibility */
+  font-size: 20px; /* Increased Font Size */
+  font-weight: bold;
+  text-align: center;
+  line-height: 45px;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+  position: absolute;
+  left: 1128px;
+  top: 68px;
+  z-index: 1000; /* Ensures it's above other elements */
+}
+
+.sign-in-button:hover {
+  background-color: rgba(255, 255, 255, 0.2); 
+  color: white;
+}
+.vector {
+  width: 2.57%;
+  height: 1.81%;
+  position: absolute;
+  right: 4.79%;
+  left: 92.64%;
+  bottom: 93.94%;
+  top: 4.24%;
+  overflow: visible;
+}
+.rectangle-10 {
+  background: linear-gradient(
+    180deg,
+    rgba(11, 29, 38, 0.27) 0%,
+    rgba(217, 217, 217, 0) 100%
+  );
+  border-radius: 41px;
+  opacity: 0.7;
+  width: 417px;
+  height: 416px;
+  position: absolute;
+  left: 35px;
+  top: 1427.55px;
+  transform-origin: 0 0;
+  transform: rotate(-54.991deg) scale(1, 1);
+}
+.rectangle-11 {
+  background: linear-gradient(
+    180deg,
+    rgba(75, 164, 168, 0.1) 0%,
+    rgba(217, 217, 217, 0) 100%
+  );
+  border-radius: 41px;
+  width: 417px;
+  height: 416px;
+  position: absolute;
+  left: 1080.53px;
+  top: 659px;
+  transform-origin: 0 0;
+  transform: rotate(34.151deg) scale(1, 1);
+}
+.lorem-ipsum-dolor-sit-amet-consectetur-adipiscing-elit-sed-do-eiusmod-tempor-incididunt-ut-labore-et-dolore-magna-aliqua-ut-enim-ad-minim-veniam-quis-nostrud-exercitation-ullamco-laboris-nisi-ut-aliquip-ex-ea-commodo-consequat-duis-aute-irure-dolor-in {
+  color: #000000;
+  text-align: left;
+  font-family: "AdLaMDisplay-Regular", sans-serif;
+  font-size: 20px;
+  line-height: 22px;
+  font-weight: 400;
+  position: absolute;
+  left: 201px;
+  top: 599px;
+  width: 1100px;
+}
+.group-2 {
+  height: auto;
+  position: absolute;
+  left: 0px;
+  top: 129px;
+  overflow: visible;
+}
+.web-development-project-privacy-policy {
+  color: #ffffff;
+  text-align: center;
+  font-family: "AbrilFatface-Regular", sans-serif;
+  font-size: 64px;
+  font-weight: 400;
+  position: absolute;
+  left: 304px;
+  top: 221px;
+  width: 801px;
+  height: 158px;
+}
+.rectangle-12 {
+  background: linear-gradient(
+    180deg,
+    rgba(11, 29, 38, 0.25) 0%,
+    rgba(217, 217, 217, 0) 100%
+  );
+  border-radius: 41px;
+  width: 298.01px;
+  height: 288.96px;
+  position: absolute;
+  left: 1439.64px;
+  top: 1541.78px;
+  transform-origin: 0 0;
+  transform: rotate(125.009deg) scale(1, 1);
+}
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: -350px; /* Hidden initially */
+  width: 300px;
+  height: 100%;
+  background: linear-gradient(135deg, #0b1d26, #1f4e69);
+  border-radius: 10px;
+  box-shadow: -2px 0 15px rgba(0, 0, 0, 0.3);
+  color: white;
+  padding: 30px;
+  transition: right 0.3s ease-in-out;
+  z-index: 1000; /* Ensures it appears above other content */
+}
+.sidebar.active {
+  right: 0;
+}
+.login-button {
+  display: inline-block;
+  width: 127px;
+  height: 45px;
+  padding: 0;
+  background-color: transparent;
+  border: none;
+  color: white; /* Darker Text for Visibility */
+  font-size: 20px; /* Increased Font Size */
+  font-weight: bold;
+  text-align: center;
+  line-height: 45px;
+  cursor: pointer; /* Clickable Effect */
+  transition: 0.3s ease-in-out;
+}
+
+.login-button:hover {
+  background-color: rgba(255, 255, 255, 0.2); 
+  color: white;
+}
+
+.login-text {
+    color: white;
+}
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  color: white;
+}
+::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+a.login-text {
+  color: white;
+  text-decoration: none; /* Optional: Removes underline */
+}
+.menu-icon {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    font-size: 30px;
+    cursor: pointer;
+    color: white;
+    z-index: 1100;
+}

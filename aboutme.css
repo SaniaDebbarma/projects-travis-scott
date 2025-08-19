@@ -1,0 +1,196 @@
+.herosection,
+.herosection * {
+  box-sizing: border-box;
+}
+.herosection {
+  background: #111827;
+  padding: 96px 165px 96px 165px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  position: relative;
+  overflow: hidden;
+}
+.aboutme {
+  padding: 96px 0px 96px 0px;
+  display: flex;
+  flex-direction: row;
+  gap: 89px;
+  align-items: center;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+}
+.about {
+  flex-shrink: 0;
+  width: 0px;
+  height: 0px;
+  position: static;
+}
+.frame-38 {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+}
+.about-sania {
+  color: #e1a140;
+  text-align: left;
+  font-family: "LexendDeca-Bold", sans-serif;
+  font-size: 42px;
+  line-height: 64px;
+  font-weight: 700;
+  position: relative;
+}
+.frame-37 {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+}
+.frame-36 {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+}
+.sania-is-a-creative-entrepreneur-running-nia-clothing-ara-thrift-a-graphic-designer-ui-ux-designer-web-developer-and-a-computer-science-engineer {
+  color: #6b7280;
+  text-align: left;
+  font-family: "LexendDeca-Regular", sans-serif;
+  font-size: 16px;
+  line-height: 27px;
+  font-weight: 400;
+  position: relative;
+}
+.with-a-curious-mind-and-a-determined-heart-she-balances-her-studies-business-and-creativity-while-also-working-on-sleeping-on-time-whether-it-s-solving-tricky-coding-problems-painting-with-acrylics-or-building-cool-projects-she-s-always-up-for-a-challenge {
+  color: #6b7280;
+  text-align: left;
+  font-family: "LexendDeca-Regular", sans-serif;
+  font-size: 16px;
+  line-height: 27px;
+  font-weight: 400;
+  position: relative;
+}
+.frame-34 {
+  display: flex;
+  flex-direction: row;
+  gap: 199px;
+  align-items: center;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+}
+.frame-33 {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+}
+.hello-welcome {
+  color: #eab308;
+  text-align: left;
+  font-family: "-", sans-serif;
+  font-size: 16px;
+  line-height: 27px;
+  font-weight: 400;
+  position: relative;
+}
+.hello-welcome-span {
+  color: #eab308;
+  font-family: "Lemon-Regular", sans-serif;
+  font-size: 16px;
+  line-height: 27px;
+  font-weight: 400;
+}
+.hello-welcome-span2 {
+  color: #eab308;
+  font-family: "LexendDeca-Regular", sans-serif;
+  font-size: 16px;
+  line-height: 27px;
+  font-weight: 400;
+}
+.hello-welcome-span3 {
+  color: #eab308;
+  font-family: "Lemon-Regular", sans-serif;
+  font-size: 16px;
+  line-height: 27px;
+  font-weight: 400;
+}
+.frame-35 {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+}
+.i-m-sania-debbarma {
+  color: #f3f4f6;
+  text-align: left;
+  font-family: "LexendDeca-Bold", sans-serif;
+  font-size: 42px;
+  line-height: 64px;
+  font-weight: 700;
+  position: relative;
+}
+.i-m-a-b-tech-student-passionate-about-coding-web-development-and-graphic-designing-i-also-run-nia-clothing-and-my-thrift-store-when-i-m-not-coding-you-ll-find-me-painting-learning-new-skills-or-working-on-my-next-big-project {
+  color: #6b7280;
+  text-align: left;
+  font-family: "LexendDeca-Regular", sans-serif;
+  font-size: 16px;
+  line-height: 27px;
+  font-weight: 400;
+  position: relative;
+}
+.frame-23 {
+  background: #e1a140;
+  border-radius: 4px;
+  padding: 8px 20px 8px 20px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+  color: black;
+
+}
+.contact a {
+  
+  text-align: left;
+  font-family: "AbrilFatface-Regular", sans-serif;
+  font-size: 16px;
+  line-height: 27px;
+  font-weight: 400;
+  position: relative;
+  width: 76px;
+  text-decoration: none;
+}
+.contact a:hover{
+    color:#000000;
+}
+.sania-photo {
+  border-radius: 24px;
+  flex-shrink: 0;
+  width: 427px;
+  height: 427px;
+  position: relative;
+  object-fit: cover;
+}

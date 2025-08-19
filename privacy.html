@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./vars2.css">
+  <link rel="stylesheet" href="./privacy.css">
+  
+  
+  <style>
+   a,
+   button,
+   input,
+   select,
+   h1,
+   h2,
+   h3,
+   h4,
+   h5,
+   * {
+       box-sizing: border-box;
+       margin: 0;
+       padding: 0;
+       border: none;
+       text-decoration: none;
+       background: none;
+   
+       -webkit-font-smoothing: antialiased;
+   }
+   
+   menu, ol, ul {
+       list-style-type: none;
+       margin: 0;
+       padding: 0;
+   }
+
+   .hamburger-menu {
+     cursor: pointer;
+     z-index: 1000;
+     width: 50px; /* Adjust as needed */
+     height: 50px; /* Adjust as needed */
+     display: flex;
+     align-items: center;
+     justify-content: center;
+   }
+   </style>
+  <title>Privacy Policy</title>
+</head>
+<body>
+  <div class="urbo-studio-terms-conditions">
+    <div class="rectangle-1"></div>
+    <div class="rectangle-3"></div>
+    <button class="hamburger-menu" onclick="toggleSidebar()">
+      <img src="menu-icon.svg" alt="Menu" style="width: 100%; height: auto; pointer-events: auto;">
+    </button>
+    <button class="sign-in-button" onclick="toggleSidebar()"> SIGN IN</button>
+    <img class="vector" src="vector0.svg" />
+    <div class="rectangle-10"></div>
+    <div class="rectangle-11"></div>
+    <div
+      class="lorem-ipsum-dolor-sit-amet-consectetur-adipiscing-elit-sed-do-eiusmod-tempor-incididunt-ut-labore-et-dolore-magna-aliqua-ut-enim-ad-minim-veniam-quis-nostrud-exercitation-ullamco-laboris-nisi-ut-aliquip-ex-ea-commodo-consequat-duis-aute-irure-dolor-in"
+    >
+      Welcome to my portfolio! I am a student web developer showcasing my
+      projects, including websites, portfolios, and e-commerce sites. This Privacy
+      Policy explains how I handle any personal data collected through my
+      projects.
+      <br />
+      <br />
+      Information Collected :
+      <br />
+      <br />
+      I do not actively collect personal data from visitors. However, some
+      projects may use:
+      <br />
+      • Contact Forms – Name, email, and message content.
+      <br />
+      • Analytics Tools – To track basic visitor interactions.
+      <br />
+      • Embedded Content – Some projects may include third-party integrations like
+      maps, videos, or payment gateways that have their own privacy policies.
+      <br />
+      <br />
+      How Data is Used :
+      <br />
+      <br />
+      Any data collected is used solely for:
+      <br />
+      • Displaying and improving my projects.
+      <br />
+      • Responding to inquiries from contact forms.
+      <br />
+      • Understanding visitor interactions through analytics.
+      <br />
+      <br />
+      Third-Party Services :
+      <br />
+      <br />
+      Some projects may use third-party tools like:
+      <br />
+      • Google Analytics.
+      <br />
+      • GitHub, CodePen, or similar platforms.
+      <br />
+      • Payment or authentication services in e-commerce demos.
+      <br />
+      <br />
+      These services have their own privacy policies, and I recommend reviewing
+      them separately.
+      <br />
+      <br />
+      Data Security :
+      <br />
+      <br />
+      I do not store personal data on my portfolio. Any third-party services used
+      follow their own security practices.
+      <br />
+      <br />
+      Your Choices and Rights :
+      <br />
+      <br />
+      Since my portfolio is for display purposes, personal data collection is
+      minimal. If you contact me and want your data removed, feel free to reach
+      out.
+      <br />
+      <br />
+      Changes to This Privacy Policy :
+      <br />
+      <br />
+      I may update this policy as my portfolio evolves. Any changes will be
+      reflected here.
+      <br />
+      <br />
+      Contact Information :
+      <br />
+      <br />
+      If you have any concerns, you can reach me at:
+      <br />
+      📧 saniadebbarma792@gmail.com
+    </div>
+    <img class="group-2" src="group-20.svg" />
+    <div class="web-development-project-privacy-policy">
+      Web Development Project Privacy Policy:
+    </div>
+    <div class="rectangle-12"></div>
+  </div>
+  <div id="sidebar" class="sidebar">
+    <div class="sidebar-content">
+      <span class="close-btn" onclick="toggleSidebar()">×</span>
+      <h2>Login</h2>
+      <form>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+  
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required>
+  
+        <button type="submit">Login</button>
+        <p>Don't have an account? <a href="#">Register</a></p>
+      </form>
+    </div>
+  </div>
+
+
+<script>
+  function toggleSidebar() {
+    var sidebar = document.getElementById("sidebar");
+    if (sidebar) {
+      // Toggle the "active" class
+      sidebar.classList.toggle("active");
+    } else {
+      console.error("Sidebar element not found!");
+    }
+  }
+</script>
+</body>
+</html>
